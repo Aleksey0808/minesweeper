@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "290617007172",
+    "project_id": "minesweeper-cf1bb",
+    "storage_bucket": "minesweeper-cf1bb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:290617007172:android:5933a3cc3f3d670a593011",
+        "android_client_info": {
+          "package_name": "com.minswrpe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6TinAd-J7lFVtOdZcZ1NPexBYejtowuM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

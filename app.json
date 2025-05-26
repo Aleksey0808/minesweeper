@@ -1,0 +1,118 @@
+{
+  "expo": {
+    "name": "Minesweeper",
+    "slug": "minesweeper",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/logoIos.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/logoIos.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "This app does not use location services, but third-party libraries may require this permission.",
+        "SKAdNetworkItems": [
+          {
+            "SKAdNetworkIdentifier": "v9wttpbfk9.skadnetwork"
+          },
+          {
+            "SKAdNetworkIdentifier": "n38lu8286q.skadnetwork"
+          },
+          {
+            "SKAdNetworkIdentifier": "cstr6suwn9.skadnetwork"
+          },
+          {
+            "SKAdNetworkIdentifier": "eqhxz8m8av.skadnetwork"
+          }
+        ]
+      },
+      "googleServicesFile": "./app/GoogleService-Info.plist",
+      "bundleIdentifier": "com.minswrpe",
+      "associatedDomains": [
+        "minesweeper.onelink.me"
+      ]
+    },
+    "android": {
+      "workflow": "managed",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logoIos.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.minswrpe",
+      "googleServicesFile": "./google-services.json",
+      "permissions": [
+        "com.google.android.gms.permission.AD_ID"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/logoIos.png"
+    },
+    "plugins": [
+      "@react-native-firebase/app",
+      [
+        "onesignal-expo-plugin",
+        {
+          "mode": "production"
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "useFrameworks": "static",
+            "deploymentTarget": "15.1",
+            "stripDebugSymbols": true,
+            "enableBitcode": false
+          },
+          "android": {
+            "enableProguardInReleaseBuilds": true,
+            "extraGradlePlugins": {
+              "com.google.gms.google-services": "4.4.2"
+            },
+            "extraAppGradlePlugins": [
+              "com.google.gms.google-services"
+            ],
+            "extraDependencies": [
+              "implementation platform('com.google.firebase:firebase-bom:33.3.0')",
+              "implementation 'com.google.firebase:firebase-analytics'"
+            ]
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "3b9148df-e69d-4fd7-b294-1bc3e636adc1",
+        "build": {
+          "experimental": {
+            "ios": {
+              "appExtensions": [
+                {
+                  "targetName": "OneSignalNotificationServiceExtension",
+                  "bundleIdentifier": "com.minswrpe.OneSignalNotificationServiceExtension",
+                  "entitlements": {
+                    "com.apple.security.application-groups": [
+                      "group.com.minswrpe.onesignal"
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "runtimeVersion": "1.0.0",
+    "updates": {
+      "requestHeaders": {
+        "expo-channel-name": "minesweeper"
+      },
+      "url": "https://u.expo.dev/3b9148df-e69d-4fd7-b294-1bc3e636adc1"
+    }
+  }
+}
